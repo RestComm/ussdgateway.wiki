@@ -12,3 +12,7 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 =Downloads=
 
 
+= Building from source =
+To build Mobicents USSD Gateway from GIT master branch follow steps listed [DeployUSSDGWFromTrunk here].
+
+
