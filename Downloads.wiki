@@ -1,0 +1,14 @@
+#summary Mobicents jSS7 Downloads Page
+#labels Downloads
+
+=Disclaimer=
+
+Mobicents is an open source community project supported by its members on a voluntary basis.
+
+Any questions or comments can be posted on the [http://groups.google.com/group/mobicents-public/ mobicents-public Google Group].
+
+For *Commercial Support* please refer to our [http://telestax.com/services/ TeleStax Services] page.
+
+=Downloads=
+
+
