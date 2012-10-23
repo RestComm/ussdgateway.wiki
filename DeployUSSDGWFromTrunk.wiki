@@ -1,4 +1,4 @@
-#Deploy Mobicents USSD Gateway from master
+=Deploy Mobicents USSD Gateway from master=
 
 Below are steps to compile the USSD Gateway from GIT master branch and deploy on latest Mobicents JSLEE Server
 
@@ -14,6 +14,7 @@ Below are steps to compile the USSD Gateway from GIT master branch and deploy on
   # cd to mobicents-jainslee-2.7.0-SNAPSHOT-jboss-5.1.0.GA/jboss-5.1.0.GA/bin and start the server "./run.sh -b 127.0.0.1"
 
 
+==Prepare CLI==
 Above steps will prepare the USSD Gw, however to get the latest Command Line Interface (CLI) working below steps needs to be executed
 
   #  GIT clone jSS7 from master branch http://code.google.com/p/jss7/source/checkout
